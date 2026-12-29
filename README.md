@@ -2,7 +2,7 @@
 
 
 
-This is a mini program for addition of finger in one hand.
+This is a mini program for addition of fingers in one hand.
 
 
 
